@@ -1,0 +1,2 @@
+# Public repository catalog
+Run `python catalog.py zoro02-star > repos.json` with Python 3.10+. No dependencies or credentials are required. Output includes name, primary language and URL. An absent language becomes Unclassified. The public API is paginated and subject to GitHub rate limits. The account name is checked before constructing a URL; output is JSON rather than executable markup. The Repository class handles normalization independently of network I/O.
