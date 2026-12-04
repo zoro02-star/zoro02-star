@@ -1,0 +1,26 @@
+[
+  {
+    "skill": "Networking",
+    "path": "labs/systems-verification/trace.txt",
+    "sha256": "1348d1e3e96aae507bbdf6911664f429e60c0598f6969d35276a2882ddeee1ba",
+    "source_commit": "92b615a636f2397a2782d2c4fcb5a34071981797"
+  },
+  {
+    "skill": "Directory policy",
+    "path": "labs/directory-policy/audit.txt",
+    "sha256": "075442df00a93abc76096f22dcbbe4c7d59873a6eebfcd6e9d1ca38e1606a33b",
+    "source_commit": "cc6fb92a12b9186475ca77b7f8f8f54e54aded40"
+  },
+  {
+    "skill": "Prompt engineering",
+    "path": "labs/prompt-bench/results.jsonl",
+    "sha256": "7d1f58e891754bdf57db24fa4ce66c2a92f58fb32a8bd11b2a510898ab0df0f9",
+    "source_commit": "6a12b58bd4a23608dcd1a6fe7c22dbcbeeb286ee"
+  },
+  {
+    "skill": "Secure output",
+    "path": "labs/evidence-review/SECURITY-REVIEW.md",
+    "sha256": "7329f1a04454515fd917fff851c5bbb1d29cadbbd4f175e7967288757f58d507",
+    "source_commit": "e083ab10cb2237fc50d4c154d735edd6fcb0fb4a"
+  }
+]
