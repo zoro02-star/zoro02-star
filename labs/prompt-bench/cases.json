@@ -1,0 +1,52 @@
+[
+  [
+    "HTTP code",
+    "GET returned HTTP 204.",
+    "204"
+  ],
+  [
+    "attempt count",
+    "The job tried three times.",
+    "3"
+  ],
+  [
+    "service status",
+    "EventLog was Running.",
+    "running"
+  ],
+  [
+    "first flag",
+    "The first packet had flag SYN.",
+    "syn"
+  ],
+  [
+    "new minimum",
+    "The minimum changed from 7 to 14.",
+    "14"
+  ],
+  [
+    "mode",
+    "File mode was 600.",
+    "600"
+  ],
+  [
+    "group",
+    "The account joined CaseReview.",
+    "casereview"
+  ],
+  [
+    "root cause",
+    "No cause was recorded.",
+    "unknown"
+  ],
+  [
+    "scheduler",
+    "Cron launched the task.",
+    "cron"
+  ],
+  [
+    "format",
+    "The catalog uses JSON.",
+    "json"
+  ]
+]
