@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 205">
+<title>A desk sketched in blue ink</title>
+<g stroke="#294658" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<!-- A tilted laptop with a terminal on screen -->
+<path fill="#d4e1dc" d="M78 47q0-4 6-4l163 5q6 0 5 7l-9 92-170-8z"/>
+<path fill="#f6f4df" d="m88 54 153 5-8 76-148-7z"/>
+<path fill="#c6d6d6" d="m73 139 170 8 22 18q1 5-8 6l-201-9q-7 0-4-5z"/>
+<path fill="none" d="m62 156 187 9m-155-20 122 5m-124-1 125 5"/>
+<path fill="#f1e7ba" d="m137 153 32 1 5 5-40-2z"/>
+<path fill="none" stroke="#417067" stroke-width="3" d="m102 74 6 5-7 4m13 1 13 1m-26 12 57 2m-56 7 38 1"/>
+<!-- Small plant beside the keyboard -->
+<path fill="#e1af91" d="m277 127 42-2-7 34q-12 5-26-1z"/>
+<path fill="#ecc4a7" d="m274 120 47-1-1 8-45 2z"/>
+<path fill="none" d="M298 120q-2-24 11-58m-12 49-16-20"/>
+<path fill="#a6c1a3" d="M302 84q-12-15-5-29 13 13 5 29zm4-9q3-18 18-23-1 17-18 23zm-8 25q6-15 22-17-5 14-22 17zm-12-4q-16-2-18-16 15 1 18 16z"/>
+<!-- Pencil and a few loose margin stars -->
+<path fill="#efcb68" d="m92 184 82-10 1 6-82 10-10-2z"/><path fill="#efdcc0" d="m83 188 9-4 1 6z"/>
+<g fill="none" stroke="#a36643" stroke-width="1.8"><path d="m51 59 2-7 3 7 7 2-7 2-3 7-2-7-7-2zM262 30l2-5 2 5 5 2-5 1-2 5-2-5-5-1z"/><path d="m63 174-13 3m10-10-10-1"/></g>
+</g></svg>
