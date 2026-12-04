@@ -1,5 +1,7 @@
 # Repository directory
 
+[View the notebook portfolio online](https://zoro02-star.github.io/zoro02-star/)
+
 | Find | Repository |
 |---|---|
 | AI programs, tooling and labs | [AI](https://github.com/zoro02-star/AI) |
