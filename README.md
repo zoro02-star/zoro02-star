@@ -16,3 +16,7 @@ I’m currently working on<br>Building bug bounty automation tools, recon pipeli
 [![](https://komarev.com/ghpvc/?username=zoro02-star&icon=2&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+## Portfolio
+
+[Browse repositories and verified skill labs by topic](PORTFOLIO.md).

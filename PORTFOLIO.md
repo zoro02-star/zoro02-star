@@ -7,3 +7,10 @@
 | Python utilities | [python-applicaitons](https://github.com/zoro02-star/python-applicaitons) |
 | Static web experiments | [time](https://github.com/zoro02-star/time) |
 | PowerShell and Windows service reporting | [Service report](labs/service-report/) |
+
+## Core skill labs
+
+- Cybersecurity: [Identity alert triage](labs/identity-triage/)
+- Programming: [Public repository catalog](labs/repo-catalog/)
+- Automation: [Scheduled JSON snapshots](labs/scheduled-snapshot/) and [Windows service report](labs/service-report/)
+- AI & basics: [Evidence-backed review notes](labs/evidence-review/)
