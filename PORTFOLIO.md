@@ -14,3 +14,10 @@
 - Programming: [Public repository catalog](labs/repo-catalog/)
 - Automation: [Scheduled JSON snapshots](labs/scheduled-snapshot/) and [Windows service report](labs/service-report/)
 - AI & basics: [Evidence-backed review notes](labs/evidence-review/)
+
+## Core verification artifacts
+- [Packet capture, Linux CLI and cron run](labs/systems-verification/)
+- [Directory password policy, membership and troubleshooting](labs/directory-policy/)
+- [Prompt comparison and live structured response](labs/prompt-bench/)
+- [OOP refactor and browser security review](labs/evidence-review/SECURITY-REVIEW.md)
+- [File retrieval manifest](labs/file-index/) · [Weekly lab notes](labs/weekly-notes/)
