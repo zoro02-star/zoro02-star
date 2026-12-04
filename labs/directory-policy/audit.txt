@@ -1,0 +1,41 @@
+$ samba-tool user create case-reader
+User 'case-reader' added successfully
+
+$ samba-tool group add CaseReview
+Added group CaseReview
+
+$ samba-tool group addmembers CaseReview case-reader
+Added members to group CaseReview
+
+$ samba-tool group listmembers CaseReview
+case-reader
+
+$ samba-tool domain passwordsettings show
+Password information for domain 'DC=lab,DC=example'
+
+Password complexity: on
+Store plaintext passwords: off
+Password history length: 24
+Minimum password length: 7
+Minimum password age (days): 1
+Maximum password age (days): 42
+Account lockout duration (mins): 30
+Account lockout threshold (attempts): 0
+Reset account lockout after (mins): 30
+
+$ samba-tool domain passwordsettings set --min-pwd-length=14
+Minimum password length changed!
+All changes applied successfully!
+
+$ samba-tool domain passwordsettings show
+Password information for domain 'DC=lab,DC=example'
+
+Password complexity: on
+Store plaintext passwords: off
+Password history length: 24
+Minimum password length: 14
+Minimum password age (days): 1
+Maximum password age (days): 42
+Account lockout duration (mins): 30
+Account lockout threshold (attempts): 0
+Reset account lockout after (mins): 30
