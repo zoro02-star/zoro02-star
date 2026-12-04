@@ -1,0 +1,2 @@
+Three attempts failed.
+The previous snapshot remained readable.
